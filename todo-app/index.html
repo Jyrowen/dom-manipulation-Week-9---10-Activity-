@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 9-10 Activity - To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="todo-container">
+
+        <h1>My To-Do List</h1>
+
+        <!-- Input Row -->
+        <div class="input-row">
+            <input type="text" id="taskInput" placeholder="Enter a task...">
+            <button id="addBtn">Add</button>
+        </div>
+
+        <p class="error-msg" id="errorMsg">Please type a task before adding.</p>
+        <p class="task-count" id="taskCount">0 task(s)</p>
+
+        <ul id="todoList"></ul>
+
+        <p class="empty-msg" id="emptyMsg">No tasks yet. Add one above!</p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
